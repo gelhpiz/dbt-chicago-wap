@@ -1,0 +1,21 @@
+name: 'dbt_chicago_wap'
+version: '1.0.0'
+config-version: 2
+
+profile: 'dbt_chicago_wap'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  dbt_chicago_wap:
+    staging:
+      +materialized: table
+    marts:
+      +materialized: table

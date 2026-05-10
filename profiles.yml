@@ -1,0 +1,13 @@
+dbt_chicago_wap:
+  target: blue
+  outputs:
+    blue:
+      type: duckdb
+      path: target/chicago_employees.duckdb
+      schema: dbt_blue
+      threads: 4
+    green:
+      type: duckdb
+      path: target/chicago_employees.duckdb
+      schema: dbt_green
+      threads: 4

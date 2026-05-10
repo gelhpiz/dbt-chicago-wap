@@ -1,0 +1,6 @@
+version: 2
+
+sources:
+  - name: raw_data
+    tables:
+      - name: raw_employee_data
